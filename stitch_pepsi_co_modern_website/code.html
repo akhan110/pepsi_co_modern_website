@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Pepsi Pulse | Immersive Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&amp;family=Hanken+Grotesk:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d6e3ff",
+                    "on-error": "#690005",
+                    "on-tertiary": "#303030",
+                    "on-secondary-container": "#ffd7d2",
+                    "secondary-container": "#c90211",
+                    "background": "#121414",
+                    "on-error-container": "#ffdad6",
+                    "on-primary": "#003062",
+                    "inverse-on-surface": "#2f3131",
+                    "surface-variant": "#333535",
+                    "primary": "#a8c8ff",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-primary": "#255ea7",
+                    "surface-tint": "#a8c8ff",
+                    "surface-dim": "#121414",
+                    "surface-container-lowest": "#0c0f0f",
+                    "on-secondary": "#690004",
+                    "surface-container-high": "#282a2b",
+                    "outline": "#8c919c",
+                    "on-primary-fixed-variant": "#00468a",
+                    "secondary": "#ffb4aa",
+                    "inverse-surface": "#e2e2e2",
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "surface-container": "#1e2020",
+                    "surface-bright": "#37393a",
+                    "surface": "#121414",
+                    "surface-container-low": "#1a1c1c",
+                    "tertiary-fixed": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "on-primary-container": "#96bdff",
+                    "on-secondary-fixed-variant": "#930008",
+                    "on-tertiary-container": "#bdbdbd",
+                    "on-surface-variant": "#c2c6d2",
+                    "on-background": "#e2e2e2",
+                    "surface-container-highest": "#333535",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e2e2",
+                    "tertiary": "#c6c6c6",
+                    "secondary-fixed": "#ffdad5",
+                    "outline-variant": "#424751",
+                    "tertiary-container": "#4c4c4c",
+                    "on-secondary-fixed": "#410001",
+                    "primary-container": "#004b93",
+                    "on-primary-fixed": "#001b3c",
+                    "primary-fixed-dim": "#a8c8ff",
+                    "secondary-fixed-dim": "#ffb4aa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"],
+                    "title-md": ["Montserrat"],
+                    "display-xl": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display-xl": ["96px", {"lineHeight": "100px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .skew-section {
+            clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+        }
+        .ice-border {
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gloss-primary {
+            background: linear-gradient(180deg, #ff4d4d 0%, #c90211 100%);
+            box-shadow: inset 0 -2px 0 rgba(0,0,0,0.2), 0 4px 24px rgba(168,200,255,0.15);
+        }
+        .refreshment-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(37, 94, 167, 0.2) 0%, transparent 70%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(168, 200, 255, 0.5);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(-8deg); }
+            50% { transform: translateY(-15px) rotate(-6deg); }
+            100% { transform: translateY(0px) rotate(-8deg); }
+        }
+        .floating-product {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl dark:bg-surface-container-lowest/60 border-b border-white/10 shadow-[0px_4px_24px_rgba(168,200,255,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-xl text-headline-lg-mobile md:text-headline-lg italic font-black text-on-surface dark:text-on-background tracking-tighter cursor-pointer active:scale-95 duration-200">
+                PEPSI
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Products</a>
+<a class="font-title-md text-title-md uppercase tracking-tighter text-primary font-black border-b-2 border-secondary" href="#">What's New</a>
+<a class="font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#">History</a>
+<a class="font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Sustainability</a>
+<a class="font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Careers</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">search</span>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-2 rounded-full font-title-md text-label-sm uppercase tracking-widest gloss-primary transition-all active:scale-95">BUY NOW</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+
+<div class="absolute inset-0 refreshment-gradient"></div>
+<div class="relative w-full max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row items-center gap-12 z-10">
+<div class="flex-1 text-center md:text-left">
+<h1 class="font-display-xl text-[120px] leading-[0.9] italic font-black tracking-tighter mb-6 uppercase">
+                    The <br/><span class="text-primary text-glow">Pepsi Pulse</span>
+</h1>
+<p class="font-body-lg text-body-lg max-w-lg mb-12 text-on-surface-variant">
+                    Experience the electric fusion of culture, sports, and sound. Stay refreshed, stay loud, and feel every beat of the movement.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center md:justify-start">
+<button class="gloss-primary text-white font-headline-lg-mobile text-title-md px-12 py-4 rounded-full uppercase italic tracking-tighter transform hover:-rotate-3 transition-all duration-300">Join the Vibe</button>
+<button class="border-2 border-white text-white font-headline-lg-mobile text-title-md px-12 py-4 rounded-full uppercase italic tracking-tighter hover:bg-white hover:text-background transition-all duration-300">Watch Live</button>
+</div>
+</div>
+<div class="flex-1 relative">
+<img alt="Pepsi Bottle" class="w-full max-w-md mx-auto floating-product drop-shadow-[0_0_50px_rgba(168,200,255,0.4)]" data-alt="A cold, condensation-covered Pepsi glass bottle standing upright on a reflective surface. The background is a dramatic dark red gradient with explosive splashes of cola liquid swirling around the bottle in a dynamic, high-energy motion. Sharp lighting highlights the textures of the water droplets on the glass and the sparkling carbonation of the liquid splashes. Modern cinematic photography style with high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTfHZlyBS3MNU8XQh_Mp9h17YRG89Fnh_8lUaIqo3hkKgH3yPm8TSVxGUg3BF_NTomJYAmDgZMddKCIO6l3SFnxUSuY02gJGp_5xMfeDjiG939D1EZ6_iMTD945Z9Elc55eD7S0JDqXrDT-QCRpuw82s0ZeuAIiD7SASsxYxIPu-P5tFHCoDjQ9AvaLi-LHpkhbH7B4M8wm0hdYsApBPMwHHcngpSQHP3XS2tFUYvpcAXF3ZQhWGv59-AyUP4CAG18-6mG8uYMIE1C"/>
+</div>
+</div>
+</section>
+<!-- Cultural Impact & Bento Section -->
+<section class="bg-surface-container-low py-32 relative skew-section">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16">
+<div>
+<span class="font-label-sm text-primary uppercase tracking-[0.3em]">Icons &amp; Legends</span>
+<h2 class="font-headline-lg text-headline-lg italic uppercase mt-2">Cultural <span class="text-secondary">Impact</span></h2>
+</div>
+<p class="font-body-lg text-body-lg max-w-md text-on-surface-variant text-right hidden md:block">
+                    For decades, Pepsi has been at the epicenter of cultural shifts, defining generations through bold moves.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Bento Item 1: Sports -->
+<div class="md:col-span-8 group relative rounded-xl overflow-hidden ice-border h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide shot of a futuristic football stadium packed with fans under bright, cool blue and red floodlights. The field is lush green, and the atmosphere is electric with light trails suggesting movement and high energy. High-gloss specular reflections on the stadium architecture evoke a modern, premium sport event vibe. Cinematic lighting and deep shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkDXXW9qRn-X1L3ZKnNRtxkvUx3lf-v6-PerYYNqmjBObQZhIv6lu_rzfJG3-ouBrAs7ZOUIa6LtP4OfBDnHyIhFC3X4uku4Lmf5FVwiTCxKWXtf-KpCykiYkTD_4SAwrE_fsQBlwaaQWcGAohyLGoZfX9Efos2MCZ4oivktgYauHaRIDi6vBZvT-ywjVWS4H-ZcgJUdQeEIC_IwCwUywz7WUseb194vibOnV3tt8c9ErZo-gMdXddfREe6-h9IJmTCpWvpd1ub5m5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-primary text-on-primary font-label-sm px-3 py-1 rounded">NFL PARTNER</span>
+<span class="bg-secondary text-on-secondary font-label-sm px-3 py-1 rounded">UEFA CHAMPIONS LEAGUE</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile italic uppercase text-white mb-2">Arena of Titans</h3>
+<p class="text-on-surface-variant font-body-md max-w-md">Fueling the world's most intense rivalries and celebratory moments on the pitch and field.</p>
+</div>
+</div>
+<!-- Bento Item 2: Street Culture -->
+<div class="md:col-span-4 group relative rounded-xl overflow-hidden ice-border h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant street scene at night in a neon-lit metropolis like Tokyo or New York. Glowing red and blue signs reflect off wet pavement. A diverse group of young people in modern streetwear are laughing and dancing in a candid, high-energy moment. The style is cinematic, editorial, and captures the feeling of movement and city life." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo8wh6m-b5_hWlTk0MGWnDKU6mamrI1uM0XNtPF9R5_WL-TrXYz6f6s6GRahOfa8467WZBr7ZNXAJyCFdERRVybiB2dusCMD4NrS2dfSk8sHf5E2KMbm4RKqwQ9meBN3KbZsqDMHoEXdDEoxZIOUzyp32D2kJwrZsNWqWdyTDdl7gV2aJ-wFu-5yMMlsh5OisaB6d8QWA9KOT66XyNhwX5elSPh8K3Eh8ur9a4zXRC4CkNdt-ZRQRWiGIIkR-sRg6bX9ayFQZNFkCB"/>
+<div class="absolute inset-0 bg-gradient-to-b from-primary/20 to-background/80"></div>
+<div class="absolute inset-0 p-10 flex flex-col justify-end">
+<h3 class="font-title-md text-title-md italic uppercase text-white">Street Soul</h3>
+<p class="text-on-surface-variant font-body-md mt-2">Where fashion meets the fizz. Pepsi is the rhythm of the city.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Music Pulse Section -->
+<section class="py-32 bg-background overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="mb-20 text-center relative">
+<div class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<h2 class="font-display-xl text-headline-lg italic uppercase mb-4 z-10 relative">Music <span class="text-primary italic">Pulse</span></h2>
+<p class="text-on-surface-variant font-body-lg max-w-2xl mx-auto z-10 relative">From global superstars to underground disruptors, we amplify the sound that moves you.</p>
+</div>
+<div class="relative rounded-2xl overflow-hidden ice-border bg-surface-container-highest/20 backdrop-blur-md">
+<div class="flex flex-col lg:flex-row">
+<div class="lg:w-2/3 relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A high-energy music festival main stage at night. Explosive pyrotechnics and lasers in blue and red pierce the dark sky. A silhouettes of a massive crowd with their hands in the air are visible in the foreground. The lighting is intense and vibrant, capturing the heat and excitement of a live concert. The style is professional concert photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoPjsCHvEYSNxA4EysPcZ8M1u8co3WVtcoUAAa5ldL5lTn9qUMDl4z1xvwtCBE1M-jIo1o5EFGb6ACOKdzdTzP4aXEU_HVdLXnkHH9_JHOSL2c-c-9IQlOfeCy_MlW7XNm1queDQMJQcVYjYx1bX5_tRow41rVu_eJRyI0B24Y9OFzPdFvadZ3rxvb7oWi0xY9ARHKKbdFVpcAt_eapLGJM8dMp0rX4N3Mn6fOgzdIvzNAQoSRdlrxPMRVDQwP59XHUXgT3RUgpH0V"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-white">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="lg:w-1/3 p-12 flex flex-col justify-center">
+<span class="font-label-sm text-secondary mb-4 uppercase tracking-widest">Now Trending</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase mb-6 leading-tight">Amplified: Live in London</h3>
+<p class="text-on-surface-variant mb-8">Go behind the scenes of our latest global tour collaboration. Exclusive footage and artist interviews.</p>
+<button class="flex items-center gap-4 text-primary font-title-md hover:translate-x-2 transition-transform">
+                            VIEW ARTIST GALLERY
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Events & Calendar -->
+<section class="py-32 bg-surface-container-lowest relative">
+<div class="absolute inset-0 overflow-hidden pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/50 to-transparent"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<h2 class="font-headline-lg text-headline-lg italic uppercase mb-8">Live Events</h2>
+<div class="space-y-6">
+<!-- Event 1 -->
+<div class="group p-6 rounded-xl bg-surface-container border border-white/5 hover:bg-surface-container-high transition-all flex items-center justify-between">
+<div class="flex gap-6 items-center">
+<div class="w-16 h-16 rounded-lg bg-secondary-container flex flex-col items-center justify-center">
+<span class="font-title-md text-white">14</span>
+<span class="font-label-sm text-white/80">JUL</span>
+</div>
+<div>
+<h4 class="font-title-md text-white uppercase italic">Summer Beats Fest</h4>
+<p class="text-on-surface-variant">Miami, FL • Hard Rock Stadium</p>
+</div>
+</div>
+<button class="bg-primary/10 text-primary px-6 py-2 rounded-full font-label-sm hover:bg-primary hover:text-on-primary transition-colors">GET TICKETS</button>
+</div>
+<!-- Event 2 -->
+<div class="group p-6 rounded-xl bg-surface-container border border-white/5 hover:bg-surface-container-high transition-all flex items-center justify-between">
+<div class="flex gap-6 items-center">
+<div class="w-16 h-16 rounded-lg bg-primary-container flex flex-col items-center justify-center">
+<span class="font-title-md text-white">22</span>
+<span class="font-label-sm text-white/80">JUL</span>
+</div>
+<div>
+<h4 class="font-title-md text-white uppercase italic">Pepsi Fan Zone Live</h4>
+<p class="text-on-surface-variant">New York City • Times Square</p>
+</div>
+</div>
+<button class="bg-primary/10 text-primary px-6 py-2 rounded-full font-label-sm hover:bg-primary hover:text-on-primary transition-colors">RSVP NOW</button>
+</div>
+</div>
+</div>
+<div class="relative ice-border p-8 rounded-2xl bg-gradient-to-br from-surface-container-high to-background overflow-hidden">
+
+<div class="relative z-10">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase mb-6">Fan Zone</h3>
+<p class="text-on-surface-variant mb-10">Show us how you pulse. Tag your moments with #PepsiPulse for a chance to be featured on the global jumbotron.</p>
+<div class="grid grid-cols-3 gap-4 mb-10">
+<img class="aspect-square object-cover rounded-lg" data-alt="Candid smartphone photo of a person laughing while holding a Pepsi bottle, light catching the bubbles inside. Vibrant blue and red colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3U9xFZObWXxK9fZvY0WNMS1FULlypUyVI8PqsI5aP0sXBthJAiHf-66-0nSvPIpRZzWjdPt6AS__MFNhyIg7035E2eELWZIyfoAPqW3-RvHp43IEuG6jFF0ASByKDrRfYoe7BWgDaFKIbaOxH-tMD7DUss0WKiqJB2Qthqum-jpZ1XWaXhZfQFfD5Zazg0QzZUXSyVLadxUSc7Ipq2OuUjQK10p5vmmzVoom3QITiWkrN9XMsUc2nGkKU9RFsEcsyHgCkXv-tuU-T"/>
+<img class="aspect-square object-cover rounded-lg" data-alt="Crowd at a concert with blue and red stage lights casting a glow over the fans. One person is raising a pepsi can high." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7HKhF2_nJ91Gif9Yw00P5dm3iQCv6svmjyJ8x8wreFJUYxK733diE9-xg32V_Bezu69dQd_bLM0GpS326OYwtDdoWMshH58jP6HKMKx8nKRCUG1SsmNxhXE1RY_IxTd7symPs-dmuPSpw0pM9T0HWn0oKu7IWoTx0gQ0aU6oU5mHxJDyzqlCWnCf8oNeOFlsSKXgWm7sNKQ35xSDJVwmzmeXm1_06OUuXU8e5QBdIaTcCPxLeY0aRNP5wtRQYayvlFPi8KWwyR1rT"/>
+<img class="aspect-square object-cover rounded-lg" data-alt="Cool street wear aesthetic with a Pepsi can on a ledge, urban backdrop of colorful graffiti. Low angle shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSTUK0ovzKuYuJC8l-R7az9h_HJgaLxMuIpsBpGx6Vn-VgPzWEViwgy-3NssHG8IcC-1I0JS1p3Er8IpoKNulnhbb4wq7m_N2ww4tu_6Y6PlX0tViQsee80eAHzV8AqjVSOC9SXmPoiu0Hsrik_ktREQalZUIkHfg1sQJJ6dTJ2-1OzOhbiyru22-TtkeGJHWSwtUQvEN0S6nRz9HUVDQQuLRZ0ijdNUYOaPqJJxGfe9Nyo7n79QCiyIHPdFHdaeqYSjGMGE315cCu"/>
+</div>
+<div class="flex items-center justify-between p-4 bg-white/5 rounded-xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">share</span>
+<span class="font-label-sm text-white">FOLLOW @PEPSI</span>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">camera_alt</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">music_note</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full relative overflow-hidden -skew-y-2 origin-bottom-right bg-surface-container-lowest py-20 px-margin-desktop flex flex-col items-center gap-gutter">
+<div class="skew-y-2 flex flex-col items-center w-full max-w-container-max">
+<div class="font-headline-lg text-headline-lg font-black text-on-surface tracking-tighter mb-12 italic">PEPSI</div>
+<div class="flex flex-wrap justify-center gap-10 mb-16">
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Cookie Policy</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Accessibility</a>
+<a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Contact Us</a>
+</div>
+<div class="flex gap-8 mb-12">
+<div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+<span class="material-symbols-outlined group-hover:text-on-primary">face_nod</span>
+</div>
+<div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+<span class="material-symbols-outlined group-hover:text-on-primary">alternate_email</span>
+</div>
+<div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+<span class="material-symbols-outlined group-hover:text-on-primary">language</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-tertiary-fixed-variant opacity-60">
+                © 2024 PepsiCo, Inc. All rights reserved.
+            </p>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-secondary-container via-primary-container to-secondary-container opacity-30"></div>
+</footer>
+<script>
+        // Micro-interactions and subtle parallax
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroText = document.querySelector('h1');
+            const floatingImg = document.querySelector('.floating-product');
+            
+            if(heroText) {
+                heroText.style.transform = `translateY(${scrolled * 0.15}px)`;
+            }
+            if(floatingImg) {
+                floatingImg.style.transform = `translateY(${scrolled * 0.1}px)`;
+            }
+        });
+
+        // Hover effect for event cards
+        document.querySelectorAll('.group').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.boxShadow = '0 0 30px rgba(168, 200, 255, 0.15)';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>The Pepsi Pulse | Immersive Experience</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&amp;family=Hanken+Grotesk:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "media",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d6e3ff",
+                    "on-error": "#690005",
+                    "on-tertiary": "#303030",
+                    "on-secondary-container": "var(--color-on-secondary-container)",
+                    "secondary-container": "var(--color-secondary-container)",
+                    "background": "var(--color-background)",
+                    "on-error-container": "#ffdad6",
+                    "on-primary": "var(--color-on-primary)",
+                    "inverse-on-surface": "#2f3131",
+                    "surface-variant": "#333535",
+                    "primary": "var(--color-primary)",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-primary": "#255ea7",
+                    "surface-tint": "var(--color-primary)",
+                    "surface-dim": "var(--color-background)",
+                    "surface-container-lowest": "var(--color-surface-container-lowest)",
+                    "on-secondary": "var(--color-on-secondary)",
+                    "surface-container-high": "var(--color-surface-container-high)",
+                    "outline": "var(--color-outline)",
+                    "on-primary-fixed-variant": "#00468a",
+                    "secondary": "var(--color-secondary)",
+                    "inverse-surface": "var(--color-on-background)",
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "surface-container": "var(--color-surface-container)",
+                    "surface-bright": "var(--color-surface-container-high)",
+                    "surface": "var(--color-surface)",
+                    "surface-container-low": "var(--color-surface-container-low)",
+                    "tertiary-fixed": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "on-primary-container": "var(--color-primary)",
+                    "on-secondary-fixed-variant": "#930008",
+                    "on-tertiary-container": "#bdbdbd",
+                    "on-surface-variant": "var(--color-on-surface-variant)",
+                    "on-background": "var(--color-on-background)",
+                    "surface-container-highest": "var(--color-surface-container-highest)",
+                    "error-container": "#93000a",
+                    "on-surface": "var(--color-on-surface)",
+                    "tertiary": "#c6c6c6",
+                    "secondary-fixed": "#ffdad5",
+                    "outline-variant": "#424751",
+                    "tertiary-container": "#4c4c4c",
+                    "on-secondary-fixed": "#410001",
+                    "primary-container": "var(--color-primary-container)",
+                    "on-primary-fixed": "#001b3c",
+                    "primary-fixed-dim": "var(--color-primary)",
+                    "secondary-fixed-dim": "var(--color-secondary)"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"],
+                    "title-md": ["Montserrat"],
+                    "display-xl": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display-xl": ["96px", {"lineHeight": "100px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        :root {
+            /* Light Mode Theme colors */
+            --color-background: #ffffff;
+            --color-on-background: #121414;
+            
+            --color-surface: #f9fbfb;
+            --color-surface-container: #f0f2f5;
+            --color-surface-container-low: #f5f7fa;
+            --color-surface-container-lowest: #ffffff;
+            --color-surface-container-high: #e8eaf0;
+            --color-surface-container-highest: #dfe2eb;
+            
+            --color-on-surface: #121414;
+            --color-on-surface-variant: #40444d;
+            --color-outline: #717780;
+            
+            --color-primary: #004b93; /* Pepsi Blue */
+            --color-on-primary: #ffffff;
+            --color-primary-container: #e6f0fa;
+            --color-secondary: #e31b23; /* Pepsi Red */
+            --color-on-secondary: #ffffff;
+            
+            --color-secondary-container: #e31b23;
+            --color-on-secondary-container: #ffffff;
+            
+            --text-glow-shadow: rgba(0, 75, 147, 0.25);
+            --ice-border-color: rgba(0, 0, 0, 0.08);
+            --color-loader-bg: rgba(255, 255, 255, 0.95);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                /* Dark Mode Theme colors */
+                --color-background: #121414;
+                --color-on-background: #e2e2e2;
+                
+                --color-surface: #121414;
+                --color-surface-container: #1e2020;
+                --color-surface-container-low: #1a1c1c;
+                --color-surface-container-lowest: #0c0f0f;
+                --color-surface-container-high: #282a2b;
+                --color-surface-container-highest: #333535;
+                
+                --color-on-surface: #e2e2e2;
+                --color-on-surface-variant: #c2c6d2;
+                --color-outline: #8c919c;
+                
+                --color-primary: #a8c8ff; /* Light Pepsi Blue */
+                --color-on-primary: #003062;
+                --color-primary-container: #004b93;
+                --color-secondary: #ffb4aa; /* Light Pepsi Red */
+                --color-on-secondary: #690004;
+                
+                --color-secondary-container: #c90211;
+                --color-on-secondary-container: #ffd7d2;
+                
+                --text-glow-shadow: rgba(168, 200, 255, 0.5);
+                --ice-border-color: rgba(255, 255, 255, 0.15);
+                --color-loader-bg: rgba(18, 20, 20, 0.95);
+            }
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .skew-section {
+            clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+        }
+        .ice-border {
+            border-top: 1px solid var(--ice-border-color);
+            border-left: 1px solid var(--ice-border-color);
+        }
+        .gloss-primary {
+            background: linear-gradient(180deg, #ff4d4d 0%, #c90211 100%);
+            box-shadow: inset 0 -2px 0 rgba(0,0,0,0.2), 0 4px 24px rgba(168,200,255,0.15);
+        }
+        .refreshment-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(37, 94, 167, 0.15) 0%, transparent 70%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px var(--text-glow-shadow);
+        }
+        @keyframes float-bubble {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-160px) scale(0.8);
+                opacity: 0;
+            }
+        }
+        .bubble-element {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.25);
+            border-radius: 9999px;
+            pointer-events: none;
+            animation: float-bubble 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+
+        /* Float Up Label Styling */
+        .floating-label {
+            transition: all 0.2s ease-out;
+        }
+        .peer:focus ~ .floating-label,
+        .peer:not(:placeholder-shown) ~ .floating-label {
+            transform: translateY(-24px);
+            font-size: 11px;
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden transition-colors duration-300">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface-container-lowest/60 backdrop-blur-xl border-b border-[var(--ice-border-color)] shadow-[0px_4px_24px_rgba(168,200,255,0.15)] transition-colors duration-300">
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="font-display-xl text-headline-lg-mobile md:text-headline-lg italic font-black text-on-surface tracking-tighter cursor-pointer active:scale-95 duration-200">
+                PEPSI
+            </div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="nav-link font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#products">Products</a>
+                <a class="nav-link font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#whats-new">What's New</a>
+                <a class="nav-link font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#history">History</a>
+                <a class="nav-link font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#sustainability">Sustainability</a>
+                <a class="nav-link font-title-md text-title-md uppercase tracking-tighter text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-105 duration-300" href="#careers">Careers</a>
+            </div>
+            <div class="flex items-center gap-4 md:gap-6">
+                <span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">search</span>
+                <button class="bg-secondary-container text-on-secondary-container px-4 py-1.5 md:px-8 md:py-2 rounded-full font-title-md text-[10px] md:text-label-sm uppercase tracking-widest gloss-primary transition-all active:scale-95">BUY NOW</button>
+                <span id="menu-toggle-btn" onclick="toggleMobileMenu()" class="material-symbols-outlined text-primary cursor-pointer md:hidden hover:scale-110 transition-transform text-3xl select-none">menu</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-background/98 backdrop-blur-2xl flex flex-col justify-center items-center gap-8 md:hidden transition-all duration-300 opacity-0 pointer-events-none">
+        <a onclick="closeMobileMenu()" class="nav-link font-display-xl text-3xl uppercase tracking-tighter text-on-surface-variant font-bold hover:text-primary transition-colors" href="#products">Products</a>
+        <a onclick="closeMobileMenu()" class="nav-link font-display-xl text-3xl uppercase tracking-tighter text-on-surface-variant font-bold hover:text-primary transition-colors" href="#whats-new">What's New</a>
+        <a onclick="closeMobileMenu()" class="nav-link font-display-xl text-3xl uppercase tracking-tighter text-on-surface-variant font-bold hover:text-primary transition-colors" href="#history">History</a>
+        <a onclick="closeMobileMenu()" class="nav-link font-display-xl text-3xl uppercase tracking-tighter text-on-surface-variant font-bold hover:text-primary transition-colors" href="#sustainability">Sustainability</a>
+        <a onclick="closeMobileMenu()" class="nav-link font-display-xl text-3xl uppercase tracking-tighter text-on-surface-variant font-bold hover:text-primary transition-colors" href="#careers">Careers</a>
+    </div>
+
+    <!-- Hero Sticky Scroll Section -->
+    <section id="hero-scroll-container" class="relative h-[300vh] bg-background transition-colors duration-300">
+        <!-- Sticky Wrapper -->
+        <div class="sticky top-0 h-screen w-full flex items-center overflow-hidden">
+            <div class="absolute inset-0 refreshment-gradient z-10 pointer-events-none"></div>
+            
+            <!-- Fullscreen Animation Canvas -->
+            <canvas id="animation-canvas" class="absolute inset-0 w-full h-full object-cover z-0" style="display: none;"></canvas>
+            
+            <!-- Hero Text Content -->
+            <div class="relative w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop z-20">
+                <div id="hero-text-col" class="max-w-2xl text-center md:text-left transition-all duration-300">
+                    <h1 class="font-display-xl text-[48px] sm:text-[70px] md:text-[100px] lg:text-[120px] leading-[0.9] italic font-black tracking-tighter mb-6 uppercase">
+                        The <br/><span class="text-primary text-glow">Pepsi Pulse</span>
+                    </h1>
+                    <p class="font-body-lg text-body-lg max-w-lg mb-6 md:mb-12 text-on-surface-variant text-sm md:text-base">
+                        Experience the electric fusion of culture, sports, and sound. Stay refreshed, stay loud, and feel every beat of the movement.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                        <button onclick="document.getElementById('whats-new').scrollIntoView({behavior: 'smooth'})" class="gloss-primary text-white font-headline-lg-mobile text-title-md px-8 py-3 md:px-12 md:py-4 rounded-full uppercase italic tracking-tighter transform hover:-rotate-3 transition-all duration-300 text-sm md:text-base">Join the Vibe</button>
+                        <button onclick="document.getElementById('history').scrollIntoView({behavior: 'smooth'})" class="border-2 border-on-background text-on-background font-headline-lg-mobile text-title-md px-8 py-3 md:px-12 md:py-4 rounded-full uppercase italic tracking-tighter hover:bg-on-background hover:text-background transition-all duration-300 text-sm md:text-base">Watch Live</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fullscreen Preloading UI overlay -->
+            <div id="canvas-loader" class="absolute inset-0 z-30 flex flex-col justify-center items-center transition-all duration-700" style="background-color: var(--color-loader-bg);">
+                <div class="relative w-32 h-32 flex items-center justify-center mb-6">
+                    <!-- Circular Pepsi Loader -->
+                    <div class="absolute inset-0 rounded-full border-4 border-on-background/5 border-t-primary border-r-secondary-container animate-spin" style="animation-duration: 1.2s;"></div>
+                    <div class="absolute w-24 h-24 rounded-full bg-surface-container flex flex-col items-center justify-center shadow-inner overflow-hidden">
+                        <span id="load-percentage" class="font-display-xl text-title-md text-on-surface font-black italic">0%</span>
+                        <span class="text-[9px] font-label-sm text-primary tracking-widest uppercase mt-0.5">CHILLING</span>
+                    </div>
+                    <!-- Rising Bubbles Area -->
+                    <div id="bubble-container" class="absolute inset-0 pointer-events-none overflow-hidden rounded-full"></div>
+                </div>
+                <div class="w-48 h-1.5 bg-on-background/10 rounded-full overflow-hidden relative">
+                    <div id="loader-progress-bar" class="h-full bg-gradient-to-r from-primary via-secondary to-primary w-0 transition-all duration-150"></div>
+                </div>
+                <p class="mt-4 text-label-sm text-on-surface-variant uppercase tracking-widest text-center text-[10px] font-bold">Preparing your Pepsi experience...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Showcase Section -->
+    <section id="products" class="py-32 bg-surface-container-lowest relative overflow-hidden transition-colors duration-300">
+        <div class="absolute -top-40 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[150px]"></div>
+        <div class="absolute -bottom-40 left-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[150px]"></div>
+        
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+            <div class="mb-20 text-center">
+                <span class="font-label-sm text-secondary uppercase tracking-[0.3em]">Choose Your Vibe</span>
+                <h2 class="font-headline-lg text-headline-lg italic uppercase mt-2">The Flavor <span class="text-primary">Lineup</span></h2>
+                <p class="text-on-surface-variant font-body-lg max-w-2xl mx-auto mt-4 text-sm md:text-base">Every variant is designed to spark a different kind of energy. Bold taste, zero compromises.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1: Pepsi Classic -->
+                <div class="group relative rounded-2xl p-6 bg-gradient-to-b from-surface-container-high/40 to-background border border-[var(--ice-border-color)] transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between h-[450px]">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-primary/20 text-primary font-label-sm px-2.5 py-1 rounded text-[10px] tracking-wider uppercase font-bold">Original</span>
+                    </div>
+                    <div class="relative w-full h-48 flex justify-center items-end mt-4">
+                        <div class="w-24 h-40 rounded-xl bg-gradient-to-b from-[#004b93] via-[#002f6c] to-black shadow-lg relative flex flex-col justify-between p-3 border border-white/20 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(255,255,255,0.05)_0%,transparent_60%)]"></div>
+                            <div class="w-10 h-10 rounded-full bg-white mx-auto flex items-center justify-center relative shadow overflow-hidden mt-4">
+                                <div class="absolute top-0 w-full h-1/2 bg-[#e31b23]"></div>
+                                <div class="absolute bottom-0 w-full h-1/2 bg-[#002f6c]"></div>
+                                <div class="w-full h-2 bg-white rotate-12 absolute z-10"></div>
+                            </div>
+                            <div class="text-center font-display-xl text-title-md font-black tracking-tight text-white italic leading-none mb-4">PEPSI</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-title-md text-on-background text-xl italic uppercase">Pepsi Classic</h3>
+                        <p class="text-on-surface-variant font-body-md text-sm mt-2">The legendary taste of refreshment. Bold, crisp, and timeless.</p>
+                        <div class="flex justify-between items-center mt-6 pt-4 border-t border-[var(--ice-border-color)]">
+                            <span class="font-label-sm text-on-surface-variant font-medium">150 CALORIES</span>
+                            <button class="bg-primary text-on-primary text-xs font-bold font-label-sm px-4 py-2 rounded-full hover:bg-on-background hover:text-background transition-colors">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Pepsi Zero Sugar -->
+                <div class="group relative rounded-2xl p-6 bg-gradient-to-b from-surface-container-high/40 to-background border border-[var(--ice-border-color)] transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between h-[450px]">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-secondary/20 text-secondary font-label-sm px-2.5 py-1 rounded text-[10px] tracking-wider uppercase font-bold">Zero Sugar</span>
+                    </div>
+                    <div class="relative w-full h-48 flex justify-center items-end mt-4">
+                        <div class="w-24 h-40 rounded-xl bg-gradient-to-b from-[#1c1d1f] via-black to-[#111] shadow-lg relative flex flex-col justify-between p-3 border border-white/10 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(255,255,255,0.05)_0%,transparent_60%)]"></div>
+                            <div class="w-10 h-10 rounded-full bg-white mx-auto flex items-center justify-center relative shadow overflow-hidden mt-4">
+                                <div class="absolute top-0 w-full h-1/2 bg-[#e31b23]"></div>
+                                <div class="absolute bottom-0 w-full h-1/2 bg-[#002f6c]"></div>
+                                <div class="w-full h-2 bg-white rotate-12 absolute z-10"></div>
+                            </div>
+                            <div class="text-center font-display-xl text-title-md font-black tracking-tight text-white italic leading-none mb-4">ZERO</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-title-md text-on-background text-xl italic uppercase">Pepsi Zero Sugar</h3>
+                        <p class="text-on-surface-variant font-body-md text-sm mt-2">Maximum Pepsi taste, zero sugar. Unapologetic flavor for the bold.</p>
+                        <div class="flex justify-between items-center mt-6 pt-4 border-t border-[var(--ice-border-color)]">
+                            <span class="font-label-sm text-on-surface-variant font-medium">0 CALORIES</span>
+                            <button class="bg-secondary-container text-on-secondary-container text-xs font-bold font-label-sm px-4 py-2 rounded-full hover:bg-on-background hover:text-background transition-colors gloss-primary">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Pepsi Wild Cherry -->
+                <div class="group relative rounded-2xl p-6 bg-gradient-to-b from-surface-container-high/40 to-background border border-[var(--ice-border-color)] transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between h-[450px]">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-red-500/20 text-red-400 font-label-sm px-2.5 py-1 rounded text-[10px] tracking-wider uppercase font-bold font-medium">Wild Cherry</span>
+                    </div>
+                    <div class="relative w-full h-48 flex justify-center items-end mt-4">
+                        <div class="w-24 h-40 rounded-xl bg-gradient-to-b from-[#8a0b29] via-[#4d0011] to-black shadow-lg relative flex flex-col justify-between p-3 border border-white/20 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(255,255,255,0.05)_0%,transparent_60%)]"></div>
+                            <div class="w-10 h-10 rounded-full bg-white mx-auto flex items-center justify-center relative shadow overflow-hidden mt-4">
+                                <div class="absolute top-0 w-full h-1/2 bg-[#e31b23]"></div>
+                                <div class="absolute bottom-0 w-full h-1/2 bg-[#002f6c]"></div>
+                                <div class="w-full h-2 bg-white rotate-12 absolute z-10"></div>
+                            </div>
+                            <div class="text-center font-display-xl text-title-md font-black tracking-tight text-white italic leading-none mb-4">CHERRY</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-title-md text-on-background text-xl italic uppercase">Pepsi Wild Cherry</h3>
+                        <p class="text-on-surface-variant font-body-md text-sm mt-2">Crisp Pepsi cola infused with an explosion of wild sweet cherry flavor.</p>
+                        <div class="flex justify-between items-center mt-6 pt-4 border-t border-[var(--ice-border-color)]">
+                            <span class="font-label-sm text-on-surface-variant font-medium">160 CALORIES</span>
+                            <button class="bg-[#e31b23] text-white text-xs font-bold font-label-sm px-4 py-2 rounded-full hover:bg-on-background hover:text-background transition-colors">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Pepsi Mango -->
+                <div class="group relative rounded-2xl p-6 bg-gradient-to-b from-surface-container-high/40 to-background border border-[var(--ice-border-color)] transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between h-[450px]">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-amber-400/20 text-amber-300 font-label-sm px-2.5 py-1 rounded text-[10px] tracking-wider uppercase font-bold font-medium">Mango Flavor</span>
+                    </div>
+                    <div class="relative w-full h-48 flex justify-center items-end mt-4">
+                        <div class="w-24 h-40 rounded-xl bg-gradient-to-b from-[#f9a01b] via-[#004b93] to-black shadow-lg relative flex flex-col justify-between p-3 border border-white/20 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(255,255,255,0.05)_0%,transparent_60%)]"></div>
+                            <div class="w-10 h-10 rounded-full bg-white mx-auto flex items-center justify-center relative shadow overflow-hidden mt-4">
+                                <div class="absolute top-0 w-full h-1/2 bg-[#e31b23]"></div>
+                                <div class="absolute bottom-0 w-full h-1/2 bg-[#002f6c]"></div>
+                                <div class="w-full h-2 bg-white rotate-12 absolute z-10"></div>
+                            </div>
+                            <div class="text-center font-display-xl text-title-md font-black tracking-tight text-white italic leading-none mb-4">MANGO</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-title-md text-on-background text-xl italic uppercase">Pepsi Mango</h3>
+                        <p class="text-on-surface-variant font-body-md text-sm mt-2">A tropical fusion of classic splash and sweet ripe mango undertones.</p>
+                        <div class="flex justify-between items-center mt-6 pt-4 border-t border-[var(--ice-border-color)]">
+                            <span class="font-label-sm text-on-surface-variant font-medium">150 CALORIES</span>
+                            <button class="bg-[#f9a01b] text-black text-xs font-bold font-label-sm px-4 py-2 rounded-full hover:bg-on-background hover:text-background transition-colors font-black">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Impact & Bento Section -->
+    <section id="whats-new" class="bg-surface-container-low py-32 relative skew-section transition-colors duration-300">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-16">
+                <div>
+                    <span class="font-label-sm text-primary uppercase tracking-[0.3em]">Icons &amp; Legends</span>
+                    <h2 class="font-headline-lg text-headline-lg italic uppercase mt-2">Cultural <span class="text-secondary">Impact</span></h2>
+                </div>
+                <p class="font-body-lg text-body-lg max-w-md text-on-surface-variant text-left md:text-right mt-4 md:mt-0 text-sm md:text-base">
+                    For decades, Pepsi has been at the epicenter of cultural shifts, defining generations through bold moves.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Bento Item 1: Sports -->
+                <div class="md:col-span-8 group relative rounded-xl overflow-hidden ice-border h-[400px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkDXXW9qRn-X1L3ZKnNRtxkvUx3lf-v6-PerYYNqmjBObQZhIv6lu_rzfJG3-ouBrAs7ZOUIa6LtP4OfBDnHyIhFC3X4uku4Lmf5FVwiTCxKWXtf-KpCykiYkTD_4SAwrE_fsQBlwaaQWcGAohyLGoZfX9Efos2MCZ4oivktgYauHaRIDi6vBZvT-ywjVWS4H-ZcgJUdQeEIC_IwCwUywz7WUseb194vibOnV3tt8c9ErZo-gMdXddfREe6-h9IJmTCpWvpd1ub5m5"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 md:p-10 font-medium">
+                        <div class="flex flex-wrap gap-2 md:gap-4 mb-4">
+                            <span class="bg-primary text-on-primary font-label-sm px-3 py-1 rounded font-bold text-[10px] md:text-xs">NFL PARTNER</span>
+                            <span class="bg-secondary text-on-secondary font-label-sm px-3 py-1 rounded font-bold text-[10px] md:text-xs">UEFA CHAMPIONS</span>
+                        </div>
+                        <h3 class="font-headline-lg text-headline-lg-mobile italic uppercase text-white mb-2">Arena of Titans</h3>
+                        <p class="text-on-surface-variant font-body-md max-w-md text-sm md:text-base">Fueling the world's most intense rivalries and celebratory moments on the pitch and field.</p>
+                    </div>
+                </div>
+                <!-- Bento Item 2: Street Culture -->
+                <div class="md:col-span-4 group relative rounded-xl overflow-hidden ice-border h-[400px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo8wh6m-b5_hWlTk0MGWnDKU6mamrI1uM0XNtPF9R5_WL-TrXYz6f6s6GRahOfa8467WZBr7ZNXAJyCFdERRVybiB2dusCMD4NrS2dfSk8sHf5E2KMbm4RKqwQ9meBN3KbZsqDMHoEXdDEoxZIOUzyp32D2kJwrZsNWqWdyTDdl7gV2aJ-wFu-5yMMlsh5OisaB6d8QWA9KOT66XyNhwX5elSPh8K3Eh8ur9a4zXRC4CkNdt-ZRQRWiGIIkR-sRg6bX9ayFQZNFkCB"/>
+                    <div class="absolute inset-0 bg-gradient-to-b from-primary/20 to-background/80"></div>
+                    <div class="absolute inset-0 p-6 md:p-10 flex flex-col justify-end">
+                        <h3 class="font-title-md text-title-md italic uppercase text-white">Street Soul</h3>
+                        <p class="text-on-surface-variant font-body-md mt-2 text-sm md:text-base">Where fashion meets the fizz. Pepsi is the rhythm of the city.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Pulse Section -->
+    <section class="py-32 bg-background overflow-hidden transition-colors duration-300">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="mb-20 text-center relative">
+                <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+                <h2 class="font-display-xl text-headline-lg italic uppercase mb-4 z-10 relative">Music <span class="text-primary italic">Pulse</span></h2>
+                <p class="text-on-surface-variant font-body-lg max-w-2xl mx-auto z-10 relative text-sm md:text-base">From global superstars to underground disruptors, we amplify the sound that moves you.</p>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden ice-border bg-surface-container-highest/20 backdrop-blur-md">
+                <div class="flex flex-col lg:flex-row">
+                    <div class="lg:w-2/3 relative aspect-video group cursor-pointer">
+                        <img class="w-full h-full object-cover" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoPjsCHvEYSNxA4EysPcZ8M1u8co3WVtcoUAAa5ldL5lTn9qUMDl4z1xvwtCBE1M-jIo1o5EFGb6ACOKdzdTzP4aXEU_HVdLXnkHH9_JHOSL2c-c-9IQlOfeCy_MlW7XNm1queDQMJQcVYjYx1bX5_tRow41rVu_eJRyI0B24Y9OFzPdFvadZ3rxvb7oWi0xY9ARHKKbdFVpcAt_eapLGJM8dMp0rX4N3Mn6fOgzdIvzNAQoSRdlrxPMRVDQwP59XHUXgT3RUgpH0V"/>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-20 h-20 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <span class="material-symbols-outlined text-4xl text-white">play_arrow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/3 p-6 md:p-12 flex flex-col justify-center">
+                        <span class="font-label-sm text-secondary mb-4 uppercase tracking-widest">Now Trending</span>
+                        <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase mb-6 leading-tight">Amplified: Live in London</h3>
+                        <p class="text-on-surface-variant mb-8 font-medium text-sm md:text-base">Go behind the scenes of our latest global tour collaboration. Exclusive footage and artist interviews.</p>
+                        <button class="flex items-center gap-4 text-primary font-title-md hover:translate-x-2 transition-transform">
+                            VIEW ARTIST GALLERY
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Events & Calendar -->
+    <section class="py-32 bg-surface-container-lowest relative transition-colors duration-300">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/5 to-transparent"></div>
+        </div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-20">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg italic uppercase mb-8">Live Events</h2>
+                    <div class="space-y-6">
+                        <!-- Event 1 -->
+                        <div class="group p-6 rounded-xl bg-surface-container border border-[var(--ice-border-color)] hover:bg-surface-container-high transition-all flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+                            <div class="flex gap-6 items-center">
+                                <div class="w-16 h-16 rounded-lg bg-secondary-container flex flex-col items-center justify-center flex-shrink-0">
+                                    <span class="font-title-md text-on-secondary-container">14</span>
+                                    <span class="font-label-sm text-on-secondary-container/80 font-medium">JUL</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-title-md text-on-background uppercase italic">Summer Beats Fest</h4>
+                                    <p class="text-on-surface-variant text-sm">Miami, FL • Hard Rock Stadium</p>
+                                </div>
+                            </div>
+                            <button class="bg-primary/10 text-primary px-6 py-2 rounded-full font-label-sm hover:bg-primary hover:text-on-primary transition-colors font-bold w-full sm:w-auto text-center">GET TICKETS</button>
+                        </div>
+                        <!-- Event 2 -->
+                        <div class="group p-6 rounded-xl bg-surface-container border border-[var(--ice-border-color)] hover:bg-surface-container-high transition-all flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+                            <div class="flex gap-6 items-center">
+                                <div class="w-16 h-16 rounded-lg bg-primary-container flex flex-col items-center justify-center flex-shrink-0">
+                                    <span class="font-title-md text-primary font-black">22</span>
+                                    <span class="font-label-sm text-primary/80 font-medium">JUL</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-title-md text-on-background uppercase italic">Pepsi Fan Zone Live</h4>
+                                    <p class="text-on-surface-variant text-sm">New York City • Times Square</p>
+                                </div>
+                            </div>
+                            <button class="bg-primary/10 text-primary px-6 py-2 rounded-full font-label-sm hover:bg-primary hover:text-on-primary transition-colors font-bold w-full sm:w-auto text-center">RSVP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative ice-border p-5 md:p-8 rounded-2xl bg-gradient-to-br from-surface-container-high/40 to-background overflow-hidden">
+                    <div class="relative z-10">
+                        <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase mb-6">Fan Zone</h3>
+                        <p class="text-on-surface-variant mb-10 font-medium text-sm md:text-base">Show us how you pulse. Tag your moments with #PepsiPulse for a chance to be featured on the global jumbotron.</p>
+                        <div class="grid grid-cols-3 gap-2 md:gap-4 mb-10">
+                            <img class="aspect-square object-cover rounded-lg" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3U9xFZObWXxK9fZvY0WNMS1FULlypUyVI8PqsI5aP0sXBthJAiHf-66-0nSvPIpRZzWjdPt6AS__MFNhyIg7035E2eELWZIyfoAPqW3-RvHp43IEuG6jFF0ASByKDrRfYoe7BWgDaFKIbaOxH-tMD7DUss0WKiqJB2Qthqum-jpZ1XWaXhZfQFfD5Zazg0QzZUXSyVLadxUSc7Ipq2OuUjQK10p5vmmzVoom3QITiWkrN9XMsUc2nGkKU9RFsEcsyHgCkXv-tuU-T"/>
+                            <img class="aspect-square object-cover rounded-lg" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7HKhF2_nJ91Gif9Yw00P5dm3iQCv6svmjyJ8x8wreFJUYxK733diE9-xg32V_Bezu69dQd_bLM0GpS326OYwtDdoWMshH58jP6HKMKx8nKRCUG1SsmNxhXE1RY_IxTd7symPs-dmuPSpw0pM9T0HWn0oKu7IWoTx0gQ0aU6oU5mHxJDyzqlCWnCf8oNeOFlsSKXgWm7sNKQ35xSDJVwmzmeXm1_06OUuXU8e5QBdIaTcCPxLeY0aRNP5wtRQYayvlFPi8KWwyR1rT"/>
+                            <img class="aspect-square object-cover rounded-lg" data-alt="..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSTUK0ovzKuYuJC8l-R7az9h_HJgaLxMuIpsBpGx6Vn-VgPzWEViwgy-3NssHG8IcC-1I0JS1p3Er8IpoKNulnhbb4wq7m_N2ww4tu_6Y6PlX0tViQsee80eAHzV8AqjVSOC9SXmPoiu0Hsrik_ktREQalZUIkHfg1sQJJ6dTJ2-1OzOhbiyru22-TtkeGJHWSwtUQvEN0S6nRz9HUVDQQuLRZ0ijdNUYOaPqJJxGfe9Nyo7n79QCiyIHPdFHdaeqYSjGMGE315cCu"/>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-on-background/5 rounded-xl border border-[var(--ice-border-color)]">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary">share</span>
+                                <span class="font-label-sm text-on-surface font-medium text-[10px] md:text-xs">FOLLOW @PEPSI</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">public</span>
+                                <span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">camera_alt</span>
+                                <span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">music_note</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Timeline Section -->
+    <section id="history" class="py-32 bg-background relative overflow-hidden transition-colors duration-300">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent"></div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+            <div class="mb-20 text-center">
+                <span class="font-label-sm text-primary uppercase tracking-[0.3em]">Over A Century of Bold</span>
+                <h2 class="font-headline-lg text-headline-lg italic uppercase mt-2">Pepsi <span class="text-secondary">Legacy</span></h2>
+                <p class="text-on-surface-variant font-body-lg max-w-2xl mx-auto mt-4 text-sm md:text-base">How a small pharmacy beverage became a global icon of pop culture and energy.</p>
+            </div>
+
+            <!-- Decade Selector Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 md:gap-8 mb-12">
+                <button onclick="switchTimeline(0)" class="timeline-tab active font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-primary text-primary font-black bg-on-background/5 transition-all duration-300">1890s</button>
+                <button onclick="switchTimeline(1)" class="timeline-tab font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-[var(--ice-border-color)] text-on-surface-variant font-medium hover:border-primary transition-all duration-300">1940s</button>
+                <button onclick="switchTimeline(2)" class="timeline-tab font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-[var(--ice-border-color)] text-on-surface-variant font-medium hover:border-primary transition-all duration-300">1970s</button>
+                <button onclick="switchTimeline(3)" class="timeline-tab font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-[var(--ice-border-color)] text-on-surface-variant font-medium hover:border-primary transition-all duration-300">2000s</button>
+                <button onclick="switchTimeline(4)" class="timeline-tab font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-[var(--ice-border-color)] text-on-surface-variant font-medium hover:border-primary transition-all duration-300">Present</button>
+            </div>
+
+            <!-- Thick Carbonated Timeline progress bar -->
+            <div class="w-full h-4 bg-on-background/5 rounded-full overflow-hidden mb-16 relative border border-[var(--ice-border-color)]">
+                <div id="timeline-progress-bar" class="h-full bg-gradient-to-r from-secondary-container via-primary-container to-primary transition-all duration-500 w-[20%]" style="background-image: radial-gradient(rgba(255,255,255,0.15) 1.5px, transparent 0); background-size: 8px 8px; background-repeat: repeat-x;"></div>
+            </div>
+
+            <!-- Milestone Content -->
+            <div class="min-h-[250px] relative">
+                <div id="milestone-content" class="transition-all duration-500 opacity-100 transform translate-y-0">
+                    <div class="flex flex-col md:flex-row items-center gap-6 md:gap-12 bg-surface-container/30 border border-[var(--ice-border-color)] rounded-2xl p-5 md:p-12 backdrop-blur-md">
+                        <div class="w-20 h-20 md:w-24 md:h-24 rounded-full bg-primary/20 flex items-center justify-center text-primary font-display-xl text-2xl md:text-3xl font-black italic shadow-[0_0_30px_rgba(168,200,255,0.2)] flex-shrink-0">1898</div>
+                        <div class="flex-1 text-center md:text-left">
+                            <span class="font-label-sm text-secondary uppercase tracking-widest font-bold text-xs">The Birth of a Legend</span>
+                            <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase text-on-background mt-2 mb-4">Brad's Drink</h3>
+                            <p class="text-on-surface-variant font-body-lg text-sm md:text-base">Created by pharmacist Caleb Bradham in New Bern, North Carolina. Formulated to aid digestion and boost energy, it was renamed "Pepsi-Cola" in 1903, marking the start of a global refreshment empire.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section id="sustainability" class="py-32 bg-surface-container-low relative overflow-hidden skew-section transition-colors duration-300">
+        <div class="absolute -top-40 left-0 w-[500px] h-[500px] bg-emerald-500/5 rounded-full blur-[150px]"></div>
+        
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-20 items-center">
+                <div>
+                    <span class="font-label-sm text-primary uppercase tracking-[0.3em]">PepsiCo Positive (pep+)</span>
+                    <h2 class="font-headline-lg text-headline-lg italic uppercase mt-2 mb-6 text-on-background">Sustaining <span class="text-emerald-500">Our Planet</span></h2>
+                    <p class="text-on-surface-variant font-body-lg mb-12 text-sm md:text-base">
+                        We are transforming how we produce our drinks and source our ingredients to build a circular, carbon-neutral future. Because true refreshment shouldn't cost the Earth.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <!-- Stat 1 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="font-title-md text-on-background uppercase italic text-xs md:text-sm">100% Recycled PET Bottles</h4>
+                                <span class="font-label-sm text-emerald-500 font-bold text-[10px] md:text-xs">85% ACHIEVED</span>
+                            </div>
+                            <div class="h-3 w-full bg-on-background/5 rounded-full overflow-hidden border border-[var(--ice-border-color)]">
+                                <div class="h-full bg-gradient-to-r from-[#004b93] to-emerald-500 rounded-full" style="width: 85%; background-image: radial-gradient(rgba(255,255,255,0.15) 1px, transparent 0); background-size: 6px 6px;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Stat 2 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="font-title-md text-on-background uppercase italic text-xs md:text-sm">Water Stewardship in Water-Scarce Areas</h4>
+                                <span class="font-label-sm text-emerald-500 font-bold text-[10px] md:text-xs">72% ACHIEVED</span>
+                            </div>
+                            <div class="h-3 w-full bg-on-background/5 rounded-full overflow-hidden border border-[var(--ice-border-color)]">
+                                <div class="h-full bg-gradient-to-r from-[#004b93] to-emerald-500 rounded-full" style="width: 72%; background-image: radial-gradient(rgba(255,255,255,0.15) 1px, transparent 0); background-size: 6px 6px;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Stat 3 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="font-title-md text-on-background uppercase italic text-xs md:text-sm">Net-Zero Emissions Target</h4>
+                                <span class="font-label-sm text-emerald-500 font-bold text-[10px] md:text-xs">60% PATHWAY</span>
+                            </div>
+                            <div class="h-3 w-full bg-on-background/5 rounded-full overflow-hidden border border-[var(--ice-border-color)]">
+                                <div class="h-full bg-gradient-to-r from-[#004b93] to-emerald-500 rounded-full" style="width: 60%; background-image: radial-gradient(rgba(255,255,255,0.15) 1px, transparent 0); background-size: 6px 6px;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative rounded-2xl border border-[var(--ice-border-color)] p-5 md:p-12 bg-gradient-to-br from-surface-container-high/40 to-background flex flex-col gap-6 overflow-hidden mt-8 lg:mt-0">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_120%_0%,rgba(16,185,129,0.1)_0%,transparent_60%)]"></div>
+                    <span class="material-symbols-outlined text-5xl text-emerald-500">nature_people</span>
+                    <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase text-on-background leading-tight">Green Logistics</h3>
+                    <p class="text-on-surface-variant font-body-md text-sm md:text-base">Our electric delivery fleet is already hitting urban streets, preventing over 5,000 tons of carbon emissions annually. Every mile closer to zero.</p>
+                    <button class="border border-[var(--ice-border-color)] text-on-background rounded-full font-title-md text-sm py-3 px-6 hover:bg-on-background hover:text-background transition-colors w-fit font-bold">READ LATEST REPORT</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers & Newsletter Section -->
+    <section id="careers" class="py-32 bg-background relative overflow-hidden transition-colors duration-300">
+        <div class="absolute -top-40 right-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[150px]"></div>
+        
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-20">
+                <!-- Careers -->
+                <div>
+                    <span class="font-label-sm text-secondary uppercase tracking-[0.3em]">Join the Crew</span>
+                    <h2 class="font-headline-lg text-headline-lg italic uppercase mt-2 mb-8">Careers <span class="text-primary">at Pepsi</span></h2>
+                    <p class="text-on-surface-variant font-body-lg mb-12 text-sm md:text-base">
+                        We build the leaders, creators, and disruptors of tomorrow. If you have a passion for movement, culture, and high-energy impact, your seat is waiting.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-6 rounded-xl bg-surface-container/30 border border-[var(--ice-border-color)] hover:border-primary/30 transition-all flex justify-between items-center group cursor-pointer">
+                            <div>
+                                <span class="bg-primary/20 text-primary font-label-sm px-2 py-0.5 rounded text-[10px] uppercase font-bold">Marketing</span>
+                                <h4 class="font-title-md text-on-background uppercase italic text-lg mt-2">Brand Strategy Lead</h4>
+                                <p class="text-on-surface-variant text-sm mt-1">New York, NY • Hybrid</p>
+                            </div>
+                            <span class="material-symbols-outlined text-outline/40 group-hover:text-primary group-hover:translate-x-2 transition-all">arrow_forward</span>
+                        </div>
+
+                        <div class="p-6 rounded-xl bg-surface-container/30 border border-[var(--ice-border-color)] hover:border-primary/30 transition-all flex justify-between items-center group cursor-pointer">
+                            <div>
+                                <span class="bg-secondary/20 text-secondary font-label-sm px-2 py-0.5 rounded text-[10px] uppercase font-bold">Engineering</span>
+                                <h4 class="font-title-md text-on-background uppercase italic text-lg mt-2">Senior Supply Chain Architect</h4>
+                                <p class="text-on-surface-variant text-sm mt-1">Dallas, TX • On-site</p>
+                            </div>
+                            <span class="material-symbols-outlined text-outline/40 group-hover:text-secondary group-hover:translate-x-2 transition-all">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Form (Underlined inputs with floating labels) -->
+                <div class="relative rounded-2xl border border-[var(--ice-border-color)] p-5 md:p-12 bg-surface-container-low/40 backdrop-blur-md flex flex-col justify-between mt-8 lg:mt-0">
+                    <div>
+                        <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase text-on-background mb-4">Pepsi Fan Club</h3>
+                        <p class="text-on-surface-variant font-body-md mb-8 text-sm md:text-base">Get exclusive access to ticket drops, brand collaborations, and limited flavor releases.</p>
+                        
+                        <form id="newsletter-form" onsubmit="handleSubscribe(event)" class="space-y-8 md:space-y-12">
+                            <!-- Floating Underlined Input 1 -->
+                            <div class="relative border-b-2 border-on-background/20 focus-within:border-primary transition-all py-2 mt-6">
+                                <input type="text" id="username" required placeholder=" " class="peer w-full bg-transparent border-none focus:ring-0 text-on-background focus:outline-none font-body-lg"/>
+                                <label for="username" class="floating-label absolute left-0 top-2 text-on-surface-variant pointer-events-none font-label-sm uppercase tracking-wider">Your Name</label>
+                            </div>
+
+                            <!-- Floating Underlined Input 2 -->
+                            <div class="relative border-b-2 border-on-background/20 focus-within:border-primary transition-all py-2">
+                                <input type="email" id="email" required placeholder=" " class="peer w-full bg-transparent border-none focus:ring-0 text-on-background focus:outline-none font-body-lg"/>
+                                <label for="email" class="floating-label absolute left-0 top-2 text-on-surface-variant pointer-events-none font-label-sm uppercase tracking-wider">Email Address</label>
+                            </div>
+
+                            <button type="submit" class="w-full gloss-primary text-white font-title-md text-sm py-4 rounded-full uppercase italic tracking-widest transition-transform hover:-rotate-1 active:scale-95 duration-200 shadow-[0_4px_24px_rgba(201,2,17,0.3)] font-bold">SUBSCRIBE NOW</button>
+                        </form>
+                        
+                        <div id="subscription-success" class="hidden text-center p-6 bg-primary/10 border border-primary/20 rounded-xl text-primary font-title-md text-sm italic uppercase tracking-wider transition-all duration-500">
+                            Welcome to the Vibe! Check your inbox for exclusive drops.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full relative overflow-hidden -skew-y-2 origin-bottom-right bg-surface-container-lowest py-12 md:py-20 px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-gutter transition-colors duration-300">
+        <div class="skew-y-2 flex flex-col items-center w-full max-w-container-max">
+            <div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="font-headline-lg text-headline-lg font-black text-on-surface tracking-tighter mb-12 italic cursor-pointer">PEPSI</div>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-10 mb-16 text-sm">
+                <a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Privacy Policy</a>
+                <a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Terms of Service</a>
+                <a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Cookie Policy</a>
+                <a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Accessibility</a>
+                <a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-secondary transition-all duration-300" href="#">Contact Us</a>
+            </div>
+            <div class="flex gap-8 mb-8 md:mb-12">
+                <div class="w-12 h-12 rounded-full border border-on-background/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+                    <span class="material-symbols-outlined group-hover:text-on-primary">face_nod</span>
+                </div>
+                <div class="w-12 h-12 rounded-full border border-on-background/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+                    <span class="material-symbols-outlined group-hover:text-on-primary">alternate_email</span>
+                </div>
+                <div class="w-12 h-12 rounded-full border border-on-background/10 flex items-center justify-center hover:bg-primary transition-all group cursor-pointer">
+                    <span class="material-symbols-outlined group-hover:text-on-primary">language</span>
+                </div>
+            </div>
+            <p class="font-body-md text-body-md text-on-tertiary-fixed-variant opacity-60 text-xs md:text-sm">
+                © 2024 PepsiCo, Inc. All rights reserved.
+            </p>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-secondary-container via-primary-container to-secondary-container opacity-30"></div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Toggle logic ---
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuToggleBtn = document.getElementById('menu-toggle-btn');
+
+        function toggleMobileMenu() {
+            const isOpen = mobileMenu.classList.contains('opacity-100');
+            if (isOpen) {
+                closeMobileMenu();
+            } else {
+                mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+                mobileMenu.classList.add('opacity-100', 'pointer-events-auto');
+                menuToggleBtn.textContent = 'close';
+            }
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
+            mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+            menuToggleBtn.textContent = 'menu';
+        }
+
+        // --- Scroll Canvas & Preloader System ---
+        const canvas = document.getElementById('animation-canvas');
+        const context = canvas.getContext('2d');
+        const loader = document.getElementById('canvas-loader');
+        const percentText = document.getElementById('load-percentage');
+        const progressBar = document.getElementById('loader-progress-bar');
+        const bubbleContainer = document.getElementById('bubble-container');
+        const heroScrollContainer = document.getElementById('hero-scroll-container');
+        const heroTextCol = document.getElementById('hero-text-col');
+
+        const frameCount = 240;
+        const getFramePath = index => `./ezgif-2815edad592112e6-jpg/ezgif-frame-${index.toString().padStart(3, '0')}.jpg`;
+
+        const images = [];
+        let loadedCount = 0;
+
+        function createBubble() {
+            if (!loader || loader.style.opacity === '0') return;
+            const bubble = document.createElement('div');
+            const size = Math.random() * 5 + 3;
+            bubble.className = 'bubble-element';
+            bubble.style.width = `${size}px`;
+            bubble.style.height = `${size}px`;
+            bubble.style.left = `${Math.random() * 70 + 15}%`;
+            bubble.style.bottom = `-10px`;
+            
+            const duration = Math.random() * 0.8 + 1.0;
+            bubble.style.animationDuration = `${duration}s`;
+            bubbleContainer.appendChild(bubble);
+            
+            setTimeout(() => {
+                bubble.remove();
+            }, duration * 1000 + 100);
+        }
+
+        const bubbleSpawner = setInterval(createBubble, 120);
+
+        for (let i = 1; i <= frameCount; i++) {
+            const img = new Image();
+            img.src = getFramePath(i);
+            img.onload = () => {
+                onFrameLoaded();
+            };
+            img.onerror = () => {
+                console.error(`Failed to load frame ${i}`);
+                onFrameLoaded();
+            };
+            images.push(img);
+        }
+
+        function onFrameLoaded() {
+            loadedCount++;
+            const percent = Math.floor((loadedCount / frameCount) * 100);
+            percentText.textContent = `${percent}%`;
+            progressBar.style.width = `${percent}%`;
+            
+            if (loadedCount === frameCount) {
+                clearInterval(bubbleSpawner);
+                finishLoading();
+            }
+        }
+
+        function finishLoading() {
+            loader.style.opacity = '0';
+            loader.style.pointerEvents = 'none';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 750);
+            
+            canvas.style.display = 'block';
+            resizeCanvas();
+            drawFrame(0);
+        }
+
+        function drawFrame(index) {
+            if (!images[index] || !images[index].complete) return;
+            
+            const img = images[index];
+            const canvasWidth = canvas.width;
+            const canvasHeight = canvas.height;
+            
+            context.clearRect(0, 0, canvasWidth, canvasHeight);
+            
+            const imgWidth = img.naturalWidth || img.width;
+            const imgHeight = img.naturalHeight || img.height;
+            
+            const imgRatio = imgWidth / imgHeight;
+            const canvasRatio = canvasWidth / canvasHeight;
+            
+            let drawWidth = canvasWidth;
+            let drawHeight = canvasHeight;
+            let offsetX = 0;
+            let offsetY = 0;
+            
+            if (imgRatio < canvasRatio) {
+                drawWidth = canvasWidth;
+                drawHeight = canvasWidth / imgRatio;
+                offsetY = (canvasHeight - drawHeight) / 2;
+            } else {
+                drawHeight = canvasHeight;
+                drawWidth = canvasHeight * imgRatio;
+                offsetX = (canvasWidth - drawWidth) / 2;
+            }
+            
+            context.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+        }
+
+        function resizeCanvas() {
+            if (canvas.style.display === 'none') return;
+            
+            const rect = canvas.getBoundingClientRect();
+            const dpr = window.devicePixelRatio || 1;
+            
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            
+            context.scale(dpr, dpr);
+            updateScrollFrame();
+        }
+
+        function updateScrollFrame() {
+            const scrollTop = window.scrollY;
+            const heroHeight = heroScrollContainer.offsetHeight;
+            const windowHeight = window.innerHeight;
+            
+            const maxScroll = heroHeight - windowHeight;
+            const progress = Math.max(0, Math.min(1, scrollTop / maxScroll));
+            
+            const frameIndex = Math.floor(progress * (frameCount - 1));
+            drawFrame(frameIndex);
+            
+            if (heroTextCol) {
+                const translateY = -scrollTop * 0.18;
+                const opacity = Math.max(0, 1 - progress * 1.8);
+                heroTextCol.style.transform = `translateY(${translateY}px)`;
+                heroTextCol.style.opacity = opacity;
+            }
+        }
+
+        // --- Active Tab Link Highlighting Logic ---
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function highlightNavOnScroll() {
+            const scrollPos = window.scrollY + 120;
+            let currentSectionId = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                
+                if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    currentSectionId = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === `#${currentSectionId}`) {
+                    link.classList.remove('text-on-surface-variant', 'font-medium');
+                    link.classList.add('text-primary', 'font-black');
+                    // Only add border bottom for desktop links to keep overlay menu clean
+                    if (!link.closest('#mobile-menu')) {
+                        link.classList.add('border-b-2', 'border-secondary');
+                    }
+                } else {
+                    link.classList.remove('text-primary', 'font-black', 'border-b-2', 'border-secondary');
+                    link.classList.add('text-on-surface-variant', 'font-medium');
+                }
+            });
+        }
+
+        let isTicking = false;
+        window.addEventListener('scroll', () => {
+            if (!isTicking) {
+                window.requestAnimationFrame(() => {
+                    updateScrollFrame();
+                    highlightNavOnScroll();
+                    isTicking = false;
+                });
+                isTicking = true;
+            }
+        });
+
+        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('load', highlightNavOnScroll);
+
+        // --- Interactive History Milestones ---
+        const milestones = [
+            {
+                year: '1898',
+                tag: 'The Birth of a Legend',
+                title: "Brad's Drink",
+                desc: 'Created by pharmacist Caleb Bradham in New Bern, North Carolina. Formulated to aid digestion and boost energy, it was renamed "Pepsi-Cola" in 1903, marking the start of a global refreshment empire.'
+            },
+            {
+                year: '1940',
+                tag: 'Supporting the Troops',
+                title: 'Pepsi goes Global',
+                desc: 'Pepsi introduced its iconic red, white, and blue logo to show support for the allied efforts during World War II. The color palette stuck, defining the modern brand identity forever.'
+            },
+            {
+                year: '1975',
+                tag: 'The Pepsi Challenge',
+                title: 'Taste wins the day',
+                desc: 'The historic "Pepsi Challenge" blind taste test is launched worldwide. Proving that people overwhelmingly preferred the sweeter, crisper taste of Pepsi, it rewrote the rules of brand marketing.'
+            },
+            {
+                year: '2000',
+                tag: 'The Pop Icon Era',
+                title: 'Music & Superstars',
+                desc: 'From Britney Spears to Beyoncé, Pepsi dominates the millennium by partnering with the biggest musical names in history, cementing itself as the official drink of pop culture and energy.'
+            },
+            {
+                year: 'Present',
+                tag: 'The Modern Pulse',
+                title: 'Thirst for More',
+                desc: 'Unveiling a bold new visual identity for a new era. Focusing on digital experiences, music partnerships, zero-sugar options, and carbon-reduction initiatives to fuel generations to come.'
+            }
+        ];
+
+        function switchTimeline(index) {
+            const tabs = document.querySelectorAll('.timeline-tab');
+            const content = document.getElementById('milestone-content');
+            const progress = document.getElementById('timeline-progress-bar');
+            
+            tabs.forEach((tab, idx) => {
+                if (idx === index) {
+                    tab.className = 'timeline-tab active font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-primary text-primary font-black bg-on-background/5 transition-all duration-300';
+                } else {
+                    tab.className = 'timeline-tab font-title-md text-xs sm:text-base md:text-xl italic uppercase py-2 px-4 md:py-3 md:px-6 rounded-full border border-[var(--ice-border-color)] text-on-surface-variant font-medium hover:border-primary transition-all duration-300';
+                }
+            });
+            
+            const widths = ['20%', '40%', '60%', '80%', '100%'];
+            progress.style.width = widths[index];
+            
+            content.style.opacity = '0';
+            content.style.transform = 'translateY(15px)';
+            
+            setTimeout(() => {
+                const milestone = milestones[index];
+                content.innerHTML = `
+                    <div class="flex flex-col md:flex-row items-center gap-6 md:gap-12 bg-surface-container/30 border border-[var(--ice-border-color)] rounded-2xl p-5 md:p-12 backdrop-blur-md">
+                        <div class="w-20 h-20 md:w-24 md:h-24 rounded-full bg-primary/20 flex items-center justify-center text-primary font-display-xl text-2xl md:text-3xl font-black italic shadow-[0_0_30px_rgba(168,200,255,0.2)] flex-shrink-0">${milestone.year}</div>
+                        <div class="flex-1 text-center md:text-left">
+                            <span class="font-label-sm text-secondary uppercase tracking-widest font-bold text-xs">${milestone.tag}</span>
+                            <h3 class="font-headline-lg-mobile text-headline-lg-mobile italic uppercase text-on-background mt-2 mb-4">${milestone.title}</h3>
+                            <p class="text-on-surface-variant font-body-lg text-sm md:text-base">${milestone.desc}</p>
+                        </div>
+                    </div>
+                `;
+                
+                content.style.opacity = '1';
+                content.style.transform = 'translateY(0)';
+            }, 300);
+        }
+
+        // --- Newsletter Form Submission ---
+        function handleSubscribe(event) {
+            event.preventDefault();
+            const form = document.getElementById('newsletter-form');
+            const success = document.getElementById('subscription-success');
+            
+            form.style.opacity = '0';
+            setTimeout(() => {
+                form.style.display = 'none';
+                success.classList.remove('hidden');
+                success.classList.add('block');
+            }, 300);
+        }
+
+        // Hover shadows on cards
+        document.querySelectorAll('.group').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.boxShadow = '0 0 30px rgba(168, 200, 255, 0.15)';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
